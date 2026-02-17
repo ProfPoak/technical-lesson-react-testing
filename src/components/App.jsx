@@ -12,7 +12,7 @@ function App() {
   },[])
 
   function changeStatus(updatedUser){
-    fetch(`http://localhost:6001/users${updatedUser.id}`,{
+    fetch(`http://localhost:6001/users/${updatedUser.id}`,{
       method: "patch",
       headers: {
         "Content-Type": "application/json",
